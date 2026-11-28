@@ -1,0 +1,21 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+backgroundColor = "#f4f6fb"
+secondaryBackgroundColor = "#e8ecf6"
+textColor = "#1b2333"
+borderColor = "#dbe1ee"
+baseRadius = "0.8rem"
+baseFontSize = 14
+font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap, sans-serif"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#141b34"
+secondaryBackgroundColor = "#1f2848"
+textColor = "#e4e8f5"
+primaryColor = "#8b93ff"
+borderColor = "#2c3760"
